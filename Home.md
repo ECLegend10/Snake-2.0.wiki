@@ -60,6 +60,7 @@ If it doesn’t consume any food, the snake will continue moving and whitespaces
 4. This game could also be implemented as a 2-player game when another snake is added and it is controlled using WASD keys.
 5. The game can have a leaderboard page that shows all the high scores from every attempt by the player.
 6. The game can include a “monster” entity, which will move around the map and the player has to avoid it. This can enhance the difficulty of the game. 
+7. Three difficulties mode to choose from: Easy, Intermediate, Hardcore. Each mode has different food disappear time, different number of obstacles initialized, different snake's speed, different initialized snake's length. (Done by Ben on 27 April.)
 
 ## **List of Changes in file**
 1. Code documentation is added to the file.
@@ -69,7 +70,8 @@ If it doesn’t consume any food, the snake will continue moving and whitespaces
 5. Reduced the default length of the snake.
 6. Display and update score during gameplay.
 7. Made the food stay longer. 
-8. Randomised initialisation of 5 obstacles when the game starts.
+8. Randomized initialization of 5 obstacles when the game starts.
 9. Implement a pause screen after the game ends. 
 10. The score of the user can be recorded in the text file.
-11. In Program.cs, made initialization of snake, obstacles and food into functions. (Ben)
+11. Made initialization of snake, obstacles, and food into functions. (Ben)
+12. Implemented Easy, Intermediate, Hardcore mode for the user to choose from. (Ben)
