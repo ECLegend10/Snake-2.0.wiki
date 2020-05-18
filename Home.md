@@ -62,6 +62,7 @@ If it doesn’t consume any food, the snake will continue moving and whitespaces
 6. The game can include a “monster” entity, which will move around the map and the player has to avoid it. This can enhance the difficulty of the game. 
 7. Three difficulties mode to choose from: Easy, Intermediate, Hardcore. Each mode has different food disappear time, different number of obstacles initialized, different snake's speed, different initialized snake's length. (Done by Ben on 27 April.)
 8. An "X" is added to the game. When the snake eats the "X", the next food has a double score. (Done by Ben on 7 May.)
+9. Added ASCII Art to the SNAKE GAME TITLE. (Done by Ben on 18 May.)
 
 ## **List of Changes in file**
 1. Code documentation is added to the file.
@@ -77,3 +78,4 @@ If it doesn’t consume any food, the snake will continue moving and whitespaces
 11. Made initialization of snake, obstacles, and food into functions. (Ben)
 12. Implemented Easy, Intermediate, Hardcore mode for the user to choose from. (Ben)
 13. Implemented "A "X" is added to the game. When the snake eats the "X", the next food has double score.". (Ben)
+14. Added ASCII Art to the SNAKE GAME TITLE. (Ben)
