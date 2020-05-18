@@ -63,6 +63,7 @@ If it doesn’t consume any food, the snake will continue moving and whitespaces
 7. Three difficulties mode to choose from: Easy, Intermediate, Hardcore. Each mode has different food disappear time, different number of obstacles initialized, different snake's speed, different initialized snake's length. (Done by Ben on 27 April.)
 8. An "X" is added to the game. When the snake eats the "X", the next food has a double score. (Done by Ben on 7 May.)
 9. Added ASCII Art to the SNAKE GAME TITLE. (Done by Ben on 18 May.)
+10. Improve on the user interface. Replace the food symbol with a double heart symbol (“♥♥”) so that it is easier for the snake to reach the food and the wall with “▒” symbol. (Done by Ben on 18 May.)
 
 ## **List of Changes in file**
 1. Code documentation is added to the file.
@@ -77,5 +78,6 @@ If it doesn’t consume any food, the snake will continue moving and whitespaces
 10. The score of the user can be recorded in the text file.
 11. Made initialization of snake, obstacles, and food into functions. (Ben)
 12. Implemented Easy, Intermediate, Hardcore mode for the user to choose from. (Ben)
-13. Implemented "A "X" is added to the game. When the snake eats the "X", the next food has double score.". (Ben)
+13. Implemented "A "X" is added to the game. When the snake eats the "X", the next food has a double score.". (Ben)
 14. Added ASCII Art to the SNAKE GAME TITLE. (Ben)
+15. Replace “@” to “♥♥” and replace “=” to “▒”. (Ben)
