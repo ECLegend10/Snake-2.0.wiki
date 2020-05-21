@@ -64,6 +64,7 @@ If it doesn’t consume any food, the snake will continue moving and whitespaces
 8. An "X" is added to the game. When the snake eats the "X", the next food has a double score. (Done by Ben on 7 May.)
 9. Added ASCII Art to the SNAKE GAME TITLE. (Done by Ben on 18 May.)
 10. Improve on the user interface. Replace the food symbol with a double heart symbol (“♥♥”) so that it is easier for the snake to reach the food and the wall with “▒” symbol. (Done by Ben on 18 May.)
+11. Implement pause game during gameplay function. (Done by Ben on 20 May.)
 
 ## **List of Changes in file**
 1. Code documentation is added to the file.
@@ -81,3 +82,4 @@ If it doesn’t consume any food, the snake will continue moving and whitespaces
 13. Implemented "A "X" is added to the game. When the snake eats the "X", the next food has a double score.". (Ben)
 14. Added ASCII Art to the SNAKE GAME TITLE. (Ben)
 15. Replace “@” to “♥♥” and replace “=” to “▒”. (Ben)
+16. Implement pause game during gameplay function. (Ben)
